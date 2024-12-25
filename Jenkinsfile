@@ -58,8 +58,7 @@ pipeline {
                         // Plan the configuration
                         bat 'terraform plan'
 
-                        // Apply the configuration (auto-approve for CI/CD)
-                        bat 'terraform apply -auto-approve'
+                     
                     }
                 }
             }
